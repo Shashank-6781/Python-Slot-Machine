@@ -17,7 +17,7 @@ This is a robust, logic-driven Python 3.12 simulation of a classic 3-reel slot m
 Ensure you have Python 3.x installed.
 
 **Clone this repository:**
-git clone https://github.com/Shashank-6781/slot-machine.git
+git clone https://github.com/Shashank-6781/Python-Slot-Machine.git
 
 **Navigate to the folder and run:**
 python main.py
